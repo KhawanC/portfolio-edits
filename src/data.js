@@ -7,7 +7,6 @@ import ujiixLong from './assets/ujiix-corte-live-longo.mp4';
 import ordemParanormal from './assets/ordem-paranormal-rpg-edit.mp4';
 import limittesterLive from './assets/limittester0-corte-live.mp4';
 import campeonatoLol from './assets/campeonato-lol-edit.mp4';
-import essayVideo from './assets/essay-video.mp4';
 
 export const profile = {
   name: 'Khawan',
@@ -35,5 +34,4 @@ export const videos = [
   { title: 'Ujiix Live', tag: 'Stream cut', src: ujiixLong, horizontal: true },
   { title: 'Limittester0 Live', tag: 'Stream cut', src: limittesterLive, horizontal: true },
   { title: 'Scrim discord', tag: 'Stream cut', src: campeonatoLol, horizontal: true },
-  { title: 'Essay Video', tag: 'Video essay', src: essayVideo, horizontal: true },
 ];

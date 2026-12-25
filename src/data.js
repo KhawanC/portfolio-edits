@@ -4,6 +4,7 @@ import robloxAd from './assets/ad-roblox-short.mp4';
 import ujiixLong from './assets/ujiix-corte-live-longo.mp4';
 import limittesterLive from './assets/limittester0-corte-live.mp4';
 import campeonatoLol from './assets/campeonato-lol-edit.mp4';
+import greatExpectations from './assets/essay-great-expectations-serie-web.mp4';
 
 export const profile = {
   name: 'Khawan',
@@ -28,4 +29,5 @@ export const videos = [
   { title: 'Ujiix Live', tag: 'Stream cut', src: ujiixLong, horizontal: true },
   { title: 'Limittester0 Live', tag: 'Stream cut', src: limittesterLive, horizontal: true },
   { title: 'Scrim discord', tag: 'Stream cut', src: campeonatoLol, horizontal: true },
+  { title: 'Great Expectations', tag: 'Video essay', src: greatExpectations, horizontal: true },
 ];

@@ -1,4 +1,5 @@
 import { SimpleGrid, Stack, Box } from '@mantine/core';
+import SectionDivider from './SectionDivider';
 import VideoCard from './VideoCard';
 
 export default function VideoGrid({ videos }) {
@@ -17,7 +18,9 @@ export default function VideoGrid({ videos }) {
 
   return (
     <Box component="section" aria-label="Videos">
-      <Stack gap={{ base: 32, md: 48 }}>
+      <Stack gap={48}>
+        {vertical.length > 0 && <SectionDivider label="Short videos" />}
+
         {vertical.length > 0 && (
           <SimpleGrid
             cols={{ base: 1, xs: Math.min(columns, 2), md: columns }}
@@ -31,6 +34,10 @@ export default function VideoGrid({ videos }) {
               <VideoCard key={video.title} {...video} index={i} onPlay={handlePlay} />
             ))}
           </SimpleGrid>
+        )}
+
+        {horizontal.length > 0 && (
+          <SectionDivider label="Long videos" delay={300 + vertical.length * 80} />
         )}
 
         {horizontal.length > 0 && (

@@ -1,10 +1,7 @@
 import photo from './assets/foto-pessoal.jpg';
-import dbdRoblox from './assets/dbd-roblox-edit.mp4';
-import phantomBlade from './assets/phantom-blade-edit.mp4';
 import liveCut from './assets/pipi-corte-live.mp4';
-import roblox from './assets/roblox-edit.mp4';
+import robloxAd from './assets/ad-roblox-short.mp4';
 import ujiixLong from './assets/ujiix-corte-live-longo.mp4';
-import ordemParanormal from './assets/ordem-paranormal-rpg-edit.mp4';
 import limittesterLive from './assets/limittester0-corte-live.mp4';
 import campeonatoLol from './assets/campeonato-lol-edit.mp4';
 
@@ -27,10 +24,7 @@ export const profile = {
 // inside the same 9:16 card without being cropped.
 export const videos = [
   { title: 'Live Highlights', tag: 'Stream cut', src: liveCut },
-  { title: 'Phantom Blade', tag: 'Gaming edit', src: phantomBlade },
-  { title: 'Dead by Daylight × Roblox', tag: 'Gaming edit', src: dbdRoblox },
-  { title: 'Redliner × Roblox', tag: 'Gaming edit', src: roblox },
-  { title: 'Ordem Paranormal', tag: 'RPG edit', src: ordemParanormal, fit: 'contain' },
+  { title: 'Blox Fruits', tag: 'Roblox ad', src: robloxAd },
   { title: 'Ujiix Live', tag: 'Stream cut', src: ujiixLong, horizontal: true },
   { title: 'Limittester0 Live', tag: 'Stream cut', src: limittesterLive, horizontal: true },
   { title: 'Scrim discord', tag: 'Stream cut', src: campeonatoLol, horizontal: true },

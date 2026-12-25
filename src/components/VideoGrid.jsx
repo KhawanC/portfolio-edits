@@ -12,15 +12,18 @@ export default function VideoGrid({ videos }) {
   const vertical = videos.filter((v) => !v.horizontal);
   const horizontal = videos.filter((v) => v.horizontal);
 
+  // With fewer than 4 vertical videos, shrink and center the row instead of leaving empty columns
+  const columns = Math.min(vertical.length, 4);
+
   return (
     <Box component="section" aria-label="Videos">
       <Stack gap={{ base: 32, md: 48 }}>
         {vertical.length > 0 && (
           <SimpleGrid
-            cols={{ base: 1, xs: 2, md: 4 }}
+            cols={{ base: 1, xs: Math.min(columns, 2), md: columns }}
             spacing={{ base: 'lg', md: 'md' }}
             verticalSpacing={{ base: 32, md: 'md' }}
-            maw={{ base: 360, xs: '100%' }}
+            maw={{ base: 360, xs: columns === 1 ? 360 : '100%', md: columns < 4 ? columns * 320 : '100%' }}
             mx="auto"
             w="100%"
           >
